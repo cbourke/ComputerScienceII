@@ -100,7 +100,21 @@ Each sale includes:
 - The store (and its information) where the sale was made.
 - A number of items included in that particular sale.
 
-## Fees and Taxes
+## Stores
+
+Each store is unique identified with a UUID and has a manager (an employee) and
+an address.
+
+## Customers & Discounts
+
+A customer is always a single person.  However, depending on the type of
+customer, a discount may apply (before taxes).
+
+- Employees have a 20% discount on every item
+- Gold customers have a membership that gives them a 10% discount on every item
+- All other customers pay full price.
+
+## Taxes
 
 Depending on the customer and the items on the sale, various fees and taxes are also applied.
 
@@ -114,7 +128,7 @@ Depending on the customer and the items on the sale, various fees and taxes are 
   different rates).
 - For all dollar values, the system will need to round to the
   nearest cent.
-  
+
 # Project Outline
 
 Over the course of this semester you will iteratively design an
