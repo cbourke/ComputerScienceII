@@ -1,0 +1,21 @@
++-------------------------------------------------------------------------+
+| Sales by Customer                                                       |
++-------------------------------------------------------------------------+
+Sale       Store      Customer             Salesperson          Total
+e91c7a42-5d83-4b6f-a210-8c3e9f72d541 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Mertens, Martin      Fitzcarraldo, Malcolm $    718.31
+6b2f8d14-a937-4e50-bc61-3d9a7f25e804 b4d1f863-2a95-47c0-8e61-5f3b9d7a2048 Petrikov, Simon      Bubblegum, Bonnibel  $      0.00
+a82e5f91-3c74-4b0d-9e26-f1a7c8d53b40 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Venture, Thaddeus    Bubblegum, Bonnibel  $   1201.74
++-------------------------------------------------------------------------+
+| Sales by Total                                                          |
++-------------------------------------------------------------------------+
+Sale       Store      Customer             Salesperson          Total
+a82e5f91-3c74-4b0d-9e26-f1a7c8d53b40 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Venture, Thaddeus    Bubblegum, Bonnibel  $   1201.74
+e91c7a42-5d83-4b6f-a210-8c3e9f72d541 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Mertens, Martin      Fitzcarraldo, Malcolm $    718.31
+6b2f8d14-a937-4e50-bc61-3d9a7f25e804 b4d1f863-2a95-47c0-8e61-5f3b9d7a2048 Petrikov, Simon      Bubblegum, Bonnibel  $      0.00
++-------------------------------------------------------------------------+
+| Sales by Store                                                          |
++-------------------------------------------------------------------------+
+Sale       Store      Customer             Salesperson          Total
+6b2f8d14-a937-4e50-bc61-3d9a7f25e804 b4d1f863-2a95-47c0-8e61-5f3b9d7a2048 Petrikov, Simon      Bubblegum, Bonnibel  $      0.00
+a82e5f91-3c74-4b0d-9e26-f1a7c8d53b40 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Venture, Thaddeus    Bubblegum, Bonnibel  $   1201.74
+e91c7a42-5d83-4b6f-a210-8c3e9f72d541 7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Mertens, Martin      Fitzcarraldo, Malcolm $    718.31
