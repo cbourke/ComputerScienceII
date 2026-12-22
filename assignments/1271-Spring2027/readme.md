@@ -1,6 +1,6 @@
 # Computer Science II
 ## Assignments
-### Spring 2027
+
 ---
 
 # Assignments
