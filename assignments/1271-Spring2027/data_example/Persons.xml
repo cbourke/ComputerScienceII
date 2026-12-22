@@ -1,0 +1,250 @@
+<?xml version="1.0"?>
+<persons>
+<GoldCustomer>
+  <personUuid>e6c2a591-4d87-4f30-8b16-9a5e7c2d1043</personUuid>
+  <lastName>Venture</lastName>
+  <firstName>Hank</firstName>
+  <address>
+    <street>33 Lake View Alley</street>
+    <city>Roanoke</city>
+    <state>VA</state>
+    <country>US</country>
+    <zipCode>24040</zipCode>
+  </address>
+  <emails>
+    <email>hank.venture@flickr.com</email>
+    <email>hank.venture@mapy.cz</email>
+    <email>hank.venture@cpanel.net</email>
+  </emails>
+</GoldCustomer>
+<Person>
+  <personUuid>4f8c2b61-7a35-49d0-ae16-3c5f9b2d7048</personUuid>
+  <lastName>Quizboy</lastName>
+  <firstName>Billy</firstName>
+  <address>
+    <street>22 Candy Kingdom Way</street>
+    <city>San Diego</city>
+    <state>CA</state>
+    <country>US</country>
+    <zipCode>92101</zipCode>
+  </address>
+  <emails>
+    <email>billy.quizboy@venturemail.com</email>
+    <email>billy.quizboy@guildmail.org</email>
+  </emails>
+</Person>
+<Employee>
+  <personUuid>5d9a1f83-2c76-4e50-a8b1-7f3d6c9e2045</personUuid>
+  <lastName>Mertens</lastName>
+  <firstName>Finn</firstName>
+  <address>
+    <street>65337 Straubel Place</street>
+    <city>Muncie</city>
+    <state>IN</state>
+    <country>US</country>
+    <zipCode>47306</zipCode>
+  </address>
+  <emails>
+    <email>finn.mertens@npr.org</email>
+    <email>finn.mertens@craigslist.org</email>
+  </emails>
+</Employee>
+<Employee>
+  <personUuid>a7e4c209-6b15-43d8-9f72-0c5a1e8b6349</personUuid>
+  <lastName>Samson</lastName>
+  <firstName>Brock</firstName>
+  <address>
+    <street>81 Northport Avenue</street>
+    <city>Mobile</city>
+    <state>AL</state>
+    <country>US</country>
+    <zipCode>36628</zipCode>
+  </address>
+  <emails>
+    <email>brock.samson@engadget.com</email>
+    <email>brock.samson@wisc.edu</email>
+    <email>brock.samson@google.es</email>
+    <email>brock.samson@google.pl</email>
+  </emails>
+</Employee>
+<Person>
+  <personUuid>7c3e1a92-8b54-4d60-9f27-5a6c0e1b8345</personUuid>
+  <lastName>Grof</lastName>
+  <firstName>Betty</firstName>
+  <address>
+    <street>82 Maple Avenue</street>
+    <city>Boulder</city>
+    <state>CO</state>
+    <country>US</country>
+    <zipCode>80302</zipCode>
+  </address>
+  <emails>
+    <email>betty.grof@adventuremail.com</email>
+  </emails>
+</Person>
+<Person>
+  <personUuid>6d2a8f53-1c97-4e40-bb65-9f3d7a0c8214</personUuid>
+  <lastName>Venture</lastName>
+  <firstName>Jonas</firstName>
+  <address>
+    <street>910 Gargantua Road</street>
+    <city>Newark</city>
+    <state>NJ</state>
+    <country>US</country>
+    <zipCode>07102</zipCode>
+  </address>
+  <emails>
+    <email>jonas.venture@venturemail.com</email>
+  </emails>
+</Person>
+<Person>
+  <personUuid>9a3d7e51-2b84-46c0-a915-8f6e4d2c7031</personUuid>
+  <lastName>White</lastName>
+  <firstName>Pete</firstName>
+  <address>
+    <street>14 Science Park Drive</street>
+    <city>Columbus</city>
+    <state>OH</state>
+    <country>US</country>
+    <zipCode>43215</zipCode>
+  </address>
+  <emails>
+    <email>pete.white@venturemail.com</email>
+    <email>pete.white@conjecturaltech.com</email>
+  </emails>
+</Person>
+<Employee>
+  <personUuid>c21e7b54-9a63-4f08-bd15-6e2a3c8f7041</personUuid>
+  <lastName>Fitzcarraldo</lastName>
+  <firstName>Malcolm</firstName>
+  <address>
+    <street>0 Havey Avenue</street>
+    <city>Cleveland</city>
+    <state>OH</state>
+    <country>US</country>
+    <zipCode>44177</zipCode>
+  </address>
+  <emails>
+    <email>malcolm.fitzcarraldo@sbwire.com</email>
+    <email>malcolm.fitzcarraldo@vistaprint.com</email>
+    <email>malcolm.fitzcarraldo@gravatar.com</email>
+    <email>malcolm.fitzcarraldo@patch.com</email>
+  </emails>
+</Employee>
+<Employee>
+  <personUuid>8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47</personUuid>
+  <lastName>Bubblegum</lastName>
+  <firstName>Bonnibel</firstName>
+  <address>
+    <street>601 Lotheville Road</street>
+    <city>Savannah</city>
+    <state>GA</state>
+    <country>US</country>
+    <zipCode>31405</zipCode>
+  </address>
+  <emails>
+    <email>bonnibel.bubblegum@reverbnation.com</email>
+    <email>bonnibel.bubblegum@salon.com</email>
+  </emails>
+</Employee>
+<GoldCustomer>
+  <personUuid>1f9d3a76-8c42-4e05-a7b1-5d6e2f903814</personUuid>
+  <lastName>Mertens</lastName>
+  <firstName>Martin</firstName>
+  <address>
+    <street>5595 Saint Paul Place</street>
+    <city>Annapolis</city>
+    <state>MD</state>
+    <country>US</country>
+    <zipCode>21405</zipCode>
+  </address>
+  <emails>
+    <email>martin.mertens@amazon.co.uk</email>
+    <email>martin.mertens@sitemeter.com</email>
+    <email>martin.mertens@cmu.edu</email>
+    <email>martin.mertens@unicef.org</email>
+  </emails>
+</GoldCustomer>
+<Person>
+  <personUuid>2e6b9d41-5c73-4a08-bf16-8d3e7a1c9052</personUuid>
+  <lastName>Campbell</lastName>
+  <firstName>Fionna</firstName>
+  <address>
+    <street>19 River Lane</street>
+    <city>Chicago</city>
+    <state>IL</state>
+    <country>US</country>
+    <zipCode>60614</zipCode>
+  </address>
+  <emails>
+    <email>fionna.campbell@landofoo.com</email>
+    <email>fionna.campbell@adventuremail.com</email>
+  </emails>
+</Person>
+<GoldCustomer>
+  <personUuid>b42d8e71-3c95-4a60-9f12-7e6b5d0a8342</personUuid>
+  <lastName>Abadeer</lastName>
+  <firstName>Marceline</firstName>
+  <address>
+    <street>120 Oak Street</street>
+    <city>Portland</city>
+    <state>OR</state>
+    <country>US</country>
+    <zipCode>97201</zipCode>
+  </address>
+  <emails>
+    <email>marceline.abadeer@reverbnation.com</email>
+    <email>marceline.abadeer@musicmail.com</email>
+  </emails>
+</GoldCustomer>
+<Person>
+  <personUuid>d9a5c217-6e43-4b80-a1f9-3d7c2e8b5064</personUuid>
+  <lastName>Petrikov</lastName>
+  <firstName>Simon</firstName>
+  <address>
+    <street>45 River Road</street>
+    <city>Austin</city>
+    <state>TX</state>
+    <country>US</country>
+    <zipCode>78701</zipCode>
+  </address>
+  <emails>
+    <email>simon.petrikov@landofoo.com</email>
+    <email>simon.petrikov@cartoonmail.com</email>
+    <email>simon.petrikov@icekingdom.org</email>
+  </emails>
+</Person>
+<GoldCustomer>
+  <personUuid>3b8f6d12-e951-4a73-bc04-2d7e9f1a5860</personUuid>
+  <lastName>Venture</lastName>
+  <firstName>Dean</firstName>
+  <address>
+    <street>7 Sunbrook Center</street>
+    <city>Young America</city>
+    <state>MN</state>
+    <country>US</country>
+    <zipCode>55551</zipCode>
+  </address>
+  <emails>
+    <email>dean.venture@elpais.com</email>
+    <email>dean.venture@unblog.fr</email>
+    <email>dean.venture@hugedomains.com</email>
+  </emails>
+</GoldCustomer>
+<Person>
+  <personUuid>a1f7c4d8-9e52-4b30-8c61-2d5a7e0f9346</personUuid>
+  <lastName>Venture</lastName>
+  <firstName>Thaddeus</firstName>
+  <address>
+    <street>77 Monarch Boulevard</street>
+    <city>Denver</city>
+    <state>CO</state>
+    <country>US</country>
+    <zipCode>80203</zipCode>
+  </address>
+  <emails>
+    <email>rusty.venture@venturemail.com</email>
+    <email>rusty.venture@science.org</email>
+  </emails>
+</Person>
+</persons>

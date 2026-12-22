@@ -1,0 +1,105 @@
++--------------------------------------------------------------------------------------------------------------------+
+| Sales Summary Report                                                                                               |
++--------------------------------------------------------------------------------------------------------------------+
+Sale                                     Customer             # Items       Total         Tax    Discount Grand Total
+6b2f8d14-a937-4e50-bc61-3d9a7f25e804     Petrikov, Simon            0 $      0.00 $      0.00 $      0.00 $      0.00
+e91c7a42-5d83-4b6f-a210-8c3e9f72d541     Mertens, Martin            2 $    749.97 $     48.15 $     79.81 $    718.31
+a82e5f91-3c74-4b0d-9e26-f1a7c8d53b40     Venture, Thaddeus          6 $   1139.44 $     62.30 $      0.00 $   1201.74
++--------------------------------------------------------------------------------------------------------------------+
+                                                                                                          $   1920.05
+
++-----------------------------------------------------+
+| Salesperson Summary Report                          |
++-----------------------------------------------------+
+Salesperson                    # Sales    Grand Total    
+Bubblegum, Bonnibel            2          $   1201.74
+Fitzcarraldo, Malcolm          1          $    718.31
+Mertens, Finn                  0          $      0.00
+Samson, Brock                  0          $      0.00
++-----------------------------------------------------+
+                               3          $   1920.05
+
++----------------------------------------------------------------+
+| Store Sales Summary Report                                     |
++----------------------------------------------------------------+
+Store      Manager                        # Sales    Grand Total    
+7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 Bubblegum, Bonnibel            2          $   1920.05
+b4d1f863-2a95-47c0-8e61-5f3b9d7a2048 Fitzcarraldo, Malcolm          1          $      0.00
+c9a4e271-5b83-46d0-a1f7-2e8c6d9b5034 Bubblegum, Bonnibel            0          $      0.00
+e2c7a519-8f34-4b60-9d12-3a6e5f8c7041 Bubblegum, Bonnibel            0          $      0.00
+5f8b3d27-1c64-4a90-b2e5-7d9f6a3c1084 Mertens, Finn                  0          $      0.00
++----------------------------------------------------------------+
+                                          3          $   1920.05
+
+Sale  #a82e5f91-3c74-4b0d-9e26-f1a7c8d53b40
+Store #7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046
+Customer: 
+Venture, Thaddeus ([rusty.venture@venturemail.com, rusty.venture@science.org])
+	77 Monarch Boulevard
+	Denver CO 80203 US
+
+Sales Person: 
+Bubblegum, Bonnibel [EMPLOYEE] ([bonnibel.bubblegum@reverbnation.com, bonnibel.bubblegum@salon.com])
+	601 Lotheville Road
+	Savannah GA 31405 US
+
+Item                                                                                                       Total         Tax
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-                                                                  -=-=-=-=-=- -=-=-=-=-=-
+PlayStation 5 Digital Edition
+   Product (new) #7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046 1@$399.99/ea                                  $    399.99 $     25.68
+Diet Mt Dew (20oz)
+   Product (new) #5f8b3d27-1c64-4a90-b2e5-7d9f6a3c1084 12@$1.99/ea                                   $     23.88 $      1.53
+PlayStation 5 Digital Edition
+   Product (used) #7f3a9c2e-8b41-4d6f-a925-1c0e7b3d8f62 1@($399.99 -> $319.99)/ea)                   $    319.99 $     20.54
+Robux
+   (Gift Card #a5f9d3c1-7e28-46b0-8d14-2c6a9f5e7038)                                                 $     50.00 $      3.21
+Console Repair
+   (Service #4c9e2a71-6d83-45b0-a1f7-3e8c5d9b2046 by Samson, Brock 4.50hrs@$59.99/hr)                $    269.96 $     11.34
+Nintendo Power magazine
+   (Subscription #e4c8b271-9a53-4d60-bf12-6e3a7c5d9048 230 days@$120.00/yr)                          $     75.62 $      0.00
+                                                                                                     -=-=-=-=-=- -=-=-=-=-=-
+                                                                                                     $   1139.44 $     62.30
+                                                                                                                 -=-=-=-=-=-
+                                                                                         Grand Total $               1201.74
+Sale  #6b2f8d14-a937-4e50-bc61-3d9a7f25e804
+Store #b4d1f863-2a95-47c0-8e61-5f3b9d7a2048
+Customer: 
+Petrikov, Simon ([simon.petrikov@landofoo.com, simon.petrikov@cartoonmail.com, simon.petrikov@icekingdom.org])
+	45 River Road
+	Austin TX 78701 US
+
+Sales Person: 
+Bubblegum, Bonnibel [EMPLOYEE] ([bonnibel.bubblegum@reverbnation.com, bonnibel.bubblegum@salon.com])
+	601 Lotheville Road
+	Savannah GA 31405 US
+
+Item                                                                                                       Total         Tax
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-                                                                  -=-=-=-=-=- -=-=-=-=-=-
+                                                                                                     -=-=-=-=-=- -=-=-=-=-=-
+                                                                                                     $      0.00 $      0.00
+                                                                                                                 -=-=-=-=-=-
+                                                                                         Grand Total $                  0.00
+Sale  #e91c7a42-5d83-4b6f-a210-8c3e9f72d541
+Store #7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046
+Customer: 
+Mertens, Martin [GOLD MEMBER] ([martin.mertens@amazon.co.uk, martin.mertens@sitemeter.com, martin.mertens@cmu.edu, martin.mertens@unicef.org])
+	5595 Saint Paul Place
+	Annapolis MD 21405 US
+
+Sales Person: 
+Fitzcarraldo, Malcolm [EMPLOYEE] ([malcolm.fitzcarraldo@sbwire.com, malcolm.fitzcarraldo@vistaprint.com, malcolm.fitzcarraldo@gravatar.com, malcolm.fitzcarraldo@patch.com])
+	0 Havey Avenue
+	Cleveland OH 44177 US
+
+Item                                                                                                       Total         Tax
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-                                                                  -=-=-=-=-=- -=-=-=-=-=-
+Nintendo Switch Lite
+   Product (new) #b4d1f863-2a95-47c0-8e61-5f3b9d7a2048 3@$199.99/ea                                  $    599.97 $     38.52
+Android Store
+   (Gift Card #8c2e6b94-1d73-4a50-9f26-5b8d3e7c1042)                                                 $    150.00 $      9.63
+                                                                                                     -=-=-=-=-=- -=-=-=-=-=-
+                                                                                                     $    749.97 $     48.15
+                                                                                   Discount (10.00%) $                 79.81
+                                                                                                                 -=-=-=-=-=-
+                                                                                         Grand Total $                718.31
+

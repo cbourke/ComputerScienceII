@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<items>
+<UsedProduct>
+  <itemUuid>f3c8a615-2b49-4d70-9e31-6a5f8c2d1047</itemUuid>
+  <name>Animal Crossings</name>
+  <basePrice>59.99</basePrice>
+</UsedProduct>
+<UsedProduct>
+  <itemUuid>2a7d9e43-8c51-46b0-b3f2-5d1e7a9c6048</itemUuid>
+  <name>Oculus Rift</name>
+  <basePrice>199.99</basePrice>
+</UsedProduct>
+<GiftCard>
+  <itemUuid>3d7a1f85-9c42-4e60-b8d3-6a5f2c9e1047</itemUuid>
+  <name>Steam</name>
+</GiftCard>
+<NewProduct>
+  <itemUuid>7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046</itemUuid>
+  <name>PlayStation 5 Digital Edition</name>
+  <basePrice>399.99</basePrice>
+</NewProduct>
+<Service>
+  <itemUuid>1b6e8c34-5d92-4f70-a3c1-8e7b5d2f9046</itemUuid>
+  <name>Game Addiction Counseling</name>
+  <hourlyRate>1.99</hourlyRate>
+</Service>
+<GiftCard>
+  <itemUuid>8c2e6b94-1d73-4a50-9f26-5b8d3e7c1042</itemUuid>
+  <name>Android Store</name>
+</GiftCard>
+<Subscription>
+  <itemUuid>b7e3a912-6c45-4d80-a1f9-2e5b8c7d3046</itemUuid>
+  <name>Disney Plus</name>
+  <annualFee>89.99</annualFee>
+</Subscription>
+<NewProduct>
+  <itemUuid>b4d1f863-2a95-47c0-8e61-5f3b9d7a2048</itemUuid>
+  <name>Nintendo Switch Lite</name>
+  <basePrice>199.99</basePrice>
+</NewProduct>
+<GiftCard>
+  <itemUuid>c9a4e271-5b83-46d0-a1f7-2e8c6d9b5034</itemUuid>
+  <name>Nintendo Digital Gold</name>
+</GiftCard>
+<Service>
+  <itemUuid>9f5b3d82-1c64-47a0-b2e8-6d4f9a1c7053</itemUuid>
+  <name>VR Party Rental</name>
+  <hourlyRate>120.0</hourlyRate>
+</Service>
+<UsedProduct>
+  <itemUuid>d8b4f261-3a95-4e70-8c12-6f5d9a2b7043</itemUuid>
+  <name>Vive</name>
+  <basePrice>599.99</basePrice>
+</UsedProduct>
+<Subscription>
+  <itemUuid>e4c8b271-9a53-4d60-bf12-6e3a7c5d9048</itemUuid>
+  <name>Nintendo Power magazine</name>
+  <annualFee>120.0</annualFee>
+</Subscription>
+<GiftCard>
+  <itemUuid>a5f9d3c1-7e28-46b0-8d14-2c6a9f5e7038</itemUuid>
+  <name>Robux</name>
+</GiftCard>
+<Subscription>
+  <itemUuid>7d2a5f91-3c84-46b0-9e17-5a8d2c6f7043</itemUuid>
+  <name>X-Box Live</name>
+  <annualFee>50.0</annualFee>
+</Subscription>
+<NewProduct>
+  <itemUuid>5f8b3d27-1c64-4a90-b2e5-7d9f6a3c1084</itemUuid>
+  <name>Diet Mt Dew (20oz)</name>
+  <basePrice>1.99</basePrice>
+</NewProduct>
+<UsedProduct>
+  <itemUuid>6e1b4a92-5d83-47c0-a9f6-3b2e8d1c7054</itemUuid>
+  <name>Legend of Zelda (NES)</name>
+  <basePrice>24.5</basePrice>
+</UsedProduct>
+<Service>
+  <itemUuid>4c9e2a71-6d83-45b0-a1f7-3e8c5d9b2046</itemUuid>
+  <name>Console Repair</name>
+  <hourlyRate>59.99</hourlyRate>
+</Service>
+<NewProduct>
+  <itemUuid>e2c7a519-8f34-4b60-9d12-3a6e5f8c7041</itemUuid>
+  <name>Splatoon 2 (Digital Copy)</name>
+  <basePrice>59.99</basePrice>
+</NewProduct>
+</items>

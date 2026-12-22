@@ -1,0 +1,140 @@
+<?xml version="1.0"?>
+<stores>
+<Store>
+  <storeUuid>c9a4e271-5b83-46d0-a1f7-2e8c6d9b5034</storeUuid>
+  <manager>
+    <personUuid>8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47</personUuid>
+    <lastName>Bubblegum</lastName>
+    <firstName>Bonnibel</firstName>
+    <address>
+      <street>601 Lotheville Road</street>
+      <city>Savannah</city>
+      <state>GA</state>
+      <country>US</country>
+      <zipCode>31405</zipCode>
+    </address>
+    <emails>
+      <email>bonnibel.bubblegum@reverbnation.com</email>
+      <email>bonnibel.bubblegum@salon.com</email>
+    </emails>
+  </manager>
+  <address>
+    <street>180 Magdeline Plaza</street>
+    <city>Wichita</city>
+    <state>KS</state>
+    <country>US</country>
+    <zipCode>67230</zipCode>
+  </address>
+  <sales/>
+</Store>
+<Store>
+  <storeUuid>7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046</storeUuid>
+  <manager>
+    <personUuid>8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47</personUuid>
+    <lastName>Bubblegum</lastName>
+    <firstName>Bonnibel</firstName>
+    <address>
+      <street>601 Lotheville Road</street>
+      <city>Savannah</city>
+      <state>GA</state>
+      <country>US</country>
+      <zipCode>31405</zipCode>
+    </address>
+    <emails>
+      <email>bonnibel.bubblegum@reverbnation.com</email>
+      <email>bonnibel.bubblegum@salon.com</email>
+    </emails>
+  </manager>
+  <address>
+    <street>2 Crest Line Way</street>
+    <city>New York City</city>
+    <state>NY</state>
+    <country>US</country>
+    <zipCode>10184</zipCode>
+  </address>
+  <sales/>
+</Store>
+<Store>
+  <storeUuid>5f8b3d27-1c64-4a90-b2e5-7d9f6a3c1084</storeUuid>
+  <manager>
+    <personUuid>5d9a1f83-2c76-4e50-a8b1-7f3d6c9e2045</personUuid>
+    <lastName>Mertens</lastName>
+    <firstName>Finn</firstName>
+    <address>
+      <street>65337 Straubel Place</street>
+      <city>Muncie</city>
+      <state>IN</state>
+      <country>US</country>
+      <zipCode>47306</zipCode>
+    </address>
+    <emails>
+      <email>finn.mertens@npr.org</email>
+      <email>finn.mertens@craigslist.org</email>
+    </emails>
+  </manager>
+  <address>
+    <street>1145 Transport Drive</street>
+    <city>Gainesville</city>
+    <state>FL</state>
+    <country>US</country>
+    <zipCode>32605</zipCode>
+  </address>
+  <sales/>
+</Store>
+<Store>
+  <storeUuid>e2c7a519-8f34-4b60-9d12-3a6e5f8c7041</storeUuid>
+  <manager>
+    <personUuid>8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47</personUuid>
+    <lastName>Bubblegum</lastName>
+    <firstName>Bonnibel</firstName>
+    <address>
+      <street>601 Lotheville Road</street>
+      <city>Savannah</city>
+      <state>GA</state>
+      <country>US</country>
+      <zipCode>31405</zipCode>
+    </address>
+    <emails>
+      <email>bonnibel.bubblegum@reverbnation.com</email>
+      <email>bonnibel.bubblegum@salon.com</email>
+    </emails>
+  </manager>
+  <address>
+    <street>9257 Maywood Junction</street>
+    <city>Phoenix</city>
+    <state>AZ</state>
+    <country>US</country>
+    <zipCode>85099</zipCode>
+  </address>
+  <sales/>
+</Store>
+<Store>
+  <storeUuid>b4d1f863-2a95-47c0-8e61-5f3b9d7a2048</storeUuid>
+  <manager>
+    <personUuid>c21e7b54-9a63-4f08-bd15-6e2a3c8f7041</personUuid>
+    <lastName>Fitzcarraldo</lastName>
+    <firstName>Malcolm</firstName>
+    <address>
+      <street>0 Havey Avenue</street>
+      <city>Cleveland</city>
+      <state>OH</state>
+      <country>US</country>
+      <zipCode>44177</zipCode>
+    </address>
+    <emails>
+      <email>malcolm.fitzcarraldo@sbwire.com</email>
+      <email>malcolm.fitzcarraldo@vistaprint.com</email>
+      <email>malcolm.fitzcarraldo@gravatar.com</email>
+      <email>malcolm.fitzcarraldo@patch.com</email>
+    </emails>
+  </manager>
+  <address>
+    <street>438 Jenna Road</street>
+    <city>Huntsville</city>
+    <state>AL</state>
+    <country>US</country>
+    <zipCode>35815</zipCode>
+  </address>
+  <sales/>
+</Store>
+</stores>

@@ -1,0 +1,250 @@
+{
+"persons": [
+  {
+    "personUuid": "e6c2a591-4d87-4f30-8b16-9a5e7c2d1043",
+    "lastName": "Venture",
+    "firstName": "Hank",
+    "address": {
+      "street": "33 Lake View Alley",
+      "city": "Roanoke",
+      "state": "VA",
+      "country": "US",
+      "zipCode": "24040"
+    },
+    "emails": [
+      "hank.venture@flickr.com",
+      "hank.venture@mapy.cz",
+      "hank.venture@cpanel.net"
+    ]
+  },
+  {
+    "personUuid": "4f8c2b61-7a35-49d0-ae16-3c5f9b2d7048",
+    "lastName": "Quizboy",
+    "firstName": "Billy",
+    "address": {
+      "street": "22 Candy Kingdom Way",
+      "city": "San Diego",
+      "state": "CA",
+      "country": "US",
+      "zipCode": "92101"
+    },
+    "emails": [
+      "billy.quizboy@venturemail.com",
+      "billy.quizboy@guildmail.org"
+    ]
+  },
+  {
+    "personUuid": "5d9a1f83-2c76-4e50-a8b1-7f3d6c9e2045",
+    "lastName": "Mertens",
+    "firstName": "Finn",
+    "address": {
+      "street": "65337 Straubel Place",
+      "city": "Muncie",
+      "state": "IN",
+      "country": "US",
+      "zipCode": "47306"
+    },
+    "emails": [
+      "finn.mertens@npr.org",
+      "finn.mertens@craigslist.org"
+    ]
+  },
+  {
+    "personUuid": "a7e4c209-6b15-43d8-9f72-0c5a1e8b6349",
+    "lastName": "Samson",
+    "firstName": "Brock",
+    "address": {
+      "street": "81 Northport Avenue",
+      "city": "Mobile",
+      "state": "AL",
+      "country": "US",
+      "zipCode": "36628"
+    },
+    "emails": [
+      "brock.samson@engadget.com",
+      "brock.samson@wisc.edu",
+      "brock.samson@google.es",
+      "brock.samson@google.pl"
+    ]
+  },
+  {
+    "personUuid": "7c3e1a92-8b54-4d60-9f27-5a6c0e1b8345",
+    "lastName": "Grof",
+    "firstName": "Betty",
+    "address": {
+      "street": "82 Maple Avenue",
+      "city": "Boulder",
+      "state": "CO",
+      "country": "US",
+      "zipCode": "80302"
+    },
+    "emails": [
+      "betty.grof@adventuremail.com"
+    ]
+  },
+  {
+    "personUuid": "6d2a8f53-1c97-4e40-bb65-9f3d7a0c8214",
+    "lastName": "Venture",
+    "firstName": "Jonas",
+    "address": {
+      "street": "910 Gargantua Road",
+      "city": "Newark",
+      "state": "NJ",
+      "country": "US",
+      "zipCode": "07102"
+    },
+    "emails": [
+      "jonas.venture@venturemail.com"
+    ]
+  },
+  {
+    "personUuid": "9a3d7e51-2b84-46c0-a915-8f6e4d2c7031",
+    "lastName": "White",
+    "firstName": "Pete",
+    "address": {
+      "street": "14 Science Park Drive",
+      "city": "Columbus",
+      "state": "OH",
+      "country": "US",
+      "zipCode": "43215"
+    },
+    "emails": [
+      "pete.white@venturemail.com",
+      "pete.white@conjecturaltech.com"
+    ]
+  },
+  {
+    "personUuid": "c21e7b54-9a63-4f08-bd15-6e2a3c8f7041",
+    "lastName": "Fitzcarraldo",
+    "firstName": "Malcolm",
+    "address": {
+      "street": "0 Havey Avenue",
+      "city": "Cleveland",
+      "state": "OH",
+      "country": "US",
+      "zipCode": "44177"
+    },
+    "emails": [
+      "malcolm.fitzcarraldo@sbwire.com",
+      "malcolm.fitzcarraldo@vistaprint.com",
+      "malcolm.fitzcarraldo@gravatar.com",
+      "malcolm.fitzcarraldo@patch.com"
+    ]
+  },
+  {
+    "personUuid": "8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47",
+    "lastName": "Bubblegum",
+    "firstName": "Bonnibel",
+    "address": {
+      "street": "601 Lotheville Road",
+      "city": "Savannah",
+      "state": "GA",
+      "country": "US",
+      "zipCode": "31405"
+    },
+    "emails": [
+      "bonnibel.bubblegum@reverbnation.com",
+      "bonnibel.bubblegum@salon.com"
+    ]
+  },
+  {
+    "personUuid": "1f9d3a76-8c42-4e05-a7b1-5d6e2f903814",
+    "lastName": "Mertens",
+    "firstName": "Martin",
+    "address": {
+      "street": "5595 Saint Paul Place",
+      "city": "Annapolis",
+      "state": "MD",
+      "country": "US",
+      "zipCode": "21405"
+    },
+    "emails": [
+      "martin.mertens@amazon.co.uk",
+      "martin.mertens@sitemeter.com",
+      "martin.mertens@cmu.edu",
+      "martin.mertens@unicef.org"
+    ]
+  },
+  {
+    "personUuid": "2e6b9d41-5c73-4a08-bf16-8d3e7a1c9052",
+    "lastName": "Campbell",
+    "firstName": "Fionna",
+    "address": {
+      "street": "19 River Lane",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "zipCode": "60614"
+    },
+    "emails": [
+      "fionna.campbell@landofoo.com",
+      "fionna.campbell@adventuremail.com"
+    ]
+  },
+  {
+    "personUuid": "b42d8e71-3c95-4a60-9f12-7e6b5d0a8342",
+    "lastName": "Abadeer",
+    "firstName": "Marceline",
+    "address": {
+      "street": "120 Oak Street",
+      "city": "Portland",
+      "state": "OR",
+      "country": "US",
+      "zipCode": "97201"
+    },
+    "emails": [
+      "marceline.abadeer@reverbnation.com",
+      "marceline.abadeer@musicmail.com"
+    ]
+  },
+  {
+    "personUuid": "d9a5c217-6e43-4b80-a1f9-3d7c2e8b5064",
+    "lastName": "Petrikov",
+    "firstName": "Simon",
+    "address": {
+      "street": "45 River Road",
+      "city": "Austin",
+      "state": "TX",
+      "country": "US",
+      "zipCode": "78701"
+    },
+    "emails": [
+      "simon.petrikov@landofoo.com",
+      "simon.petrikov@cartoonmail.com",
+      "simon.petrikov@icekingdom.org"
+    ]
+  },
+  {
+    "personUuid": "3b8f6d12-e951-4a73-bc04-2d7e9f1a5860",
+    "lastName": "Venture",
+    "firstName": "Dean",
+    "address": {
+      "street": "7 Sunbrook Center",
+      "city": "Young America",
+      "state": "MN",
+      "country": "US",
+      "zipCode": "55551"
+    },
+    "emails": [
+      "dean.venture@elpais.com",
+      "dean.venture@unblog.fr",
+      "dean.venture@hugedomains.com"
+    ]
+  },
+  {
+    "personUuid": "a1f7c4d8-9e52-4b30-8c61-2d5a7e0f9346",
+    "lastName": "Venture",
+    "firstName": "Thaddeus",
+    "address": {
+      "street": "77 Monarch Boulevard",
+      "city": "Denver",
+      "state": "CO",
+      "country": "US",
+      "zipCode": "80203"
+    },
+    "emails": [
+      "rusty.venture@venturemail.com",
+      "rusty.venture@science.org"
+    ]
+  }
+]}

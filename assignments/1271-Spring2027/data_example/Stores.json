@@ -1,0 +1,140 @@
+{
+"stores": [
+  {
+    "storeUuid": "c9a4e271-5b83-46d0-a1f7-2e8c6d9b5034",
+    "manager": {
+      "personUuid": "8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47",
+      "lastName": "Bubblegum",
+      "firstName": "Bonnibel",
+      "address": {
+        "street": "601 Lotheville Road",
+        "city": "Savannah",
+        "state": "GA",
+        "country": "US",
+        "zipCode": "31405"
+      },
+      "emails": [
+        "bonnibel.bubblegum@reverbnation.com",
+        "bonnibel.bubblegum@salon.com"
+      ]
+    },
+    "address": {
+      "street": "180 Magdeline Plaza",
+      "city": "Wichita",
+      "state": "KS",
+      "country": "US",
+      "zipCode": "67230"
+    },
+    "sales": []
+  },
+  {
+    "storeUuid": "7a9e2c41-6d83-4f15-a2b7-9c5e1d8f3046",
+    "manager": {
+      "personUuid": "8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47",
+      "lastName": "Bubblegum",
+      "firstName": "Bonnibel",
+      "address": {
+        "street": "601 Lotheville Road",
+        "city": "Savannah",
+        "state": "GA",
+        "country": "US",
+        "zipCode": "31405"
+      },
+      "emails": [
+        "bonnibel.bubblegum@reverbnation.com",
+        "bonnibel.bubblegum@salon.com"
+      ]
+    },
+    "address": {
+      "street": "2 Crest Line Way",
+      "city": "New York City",
+      "state": "NY",
+      "country": "US",
+      "zipCode": "10184"
+    },
+    "sales": []
+  },
+  {
+    "storeUuid": "5f8b3d27-1c64-4a90-b2e5-7d9f6a3c1084",
+    "manager": {
+      "personUuid": "5d9a1f83-2c76-4e50-a8b1-7f3d6c9e2045",
+      "lastName": "Mertens",
+      "firstName": "Finn",
+      "address": {
+        "street": "65337 Straubel Place",
+        "city": "Muncie",
+        "state": "IN",
+        "country": "US",
+        "zipCode": "47306"
+      },
+      "emails": [
+        "finn.mertens@npr.org",
+        "finn.mertens@craigslist.org"
+      ]
+    },
+    "address": {
+      "street": "1145 Transport Drive",
+      "city": "Gainesville",
+      "state": "FL",
+      "country": "US",
+      "zipCode": "32605"
+    },
+    "sales": []
+  },
+  {
+    "storeUuid": "e2c7a519-8f34-4b60-9d12-3a6e5f8c7041",
+    "manager": {
+      "personUuid": "8f3a2c91-7d4e-4b61-9a82-1c5e6f0b3d47",
+      "lastName": "Bubblegum",
+      "firstName": "Bonnibel",
+      "address": {
+        "street": "601 Lotheville Road",
+        "city": "Savannah",
+        "state": "GA",
+        "country": "US",
+        "zipCode": "31405"
+      },
+      "emails": [
+        "bonnibel.bubblegum@reverbnation.com",
+        "bonnibel.bubblegum@salon.com"
+      ]
+    },
+    "address": {
+      "street": "9257 Maywood Junction",
+      "city": "Phoenix",
+      "state": "AZ",
+      "country": "US",
+      "zipCode": "85099"
+    },
+    "sales": []
+  },
+  {
+    "storeUuid": "b4d1f863-2a95-47c0-8e61-5f3b9d7a2048",
+    "manager": {
+      "personUuid": "c21e7b54-9a63-4f08-bd15-6e2a3c8f7041",
+      "lastName": "Fitzcarraldo",
+      "firstName": "Malcolm",
+      "address": {
+        "street": "0 Havey Avenue",
+        "city": "Cleveland",
+        "state": "OH",
+        "country": "US",
+        "zipCode": "44177"
+      },
+      "emails": [
+        "malcolm.fitzcarraldo@sbwire.com",
+        "malcolm.fitzcarraldo@vistaprint.com",
+        "malcolm.fitzcarraldo@gravatar.com",
+        "malcolm.fitzcarraldo@patch.com"
+      ]
+    },
+    "address": {
+      "street": "438 Jenna Road",
+      "city": "Huntsville",
+      "state": "AL",
+      "country": "US",
+      "zipCode": "35815"
+    },
+    "sales": []
+  }
+]}
