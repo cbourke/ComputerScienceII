@@ -295,56 +295,58 @@ assignments in the past that you should avoid:
     Graphical User Interface program, or some other completely different
     framework.
 
-# Rubric (100 points total)
+# Rubric (100 Points Total)
 
-Grading will be based on the following items
+Grading will be based on the following criteria.
 
-Style (5)
- *  Clean, well-organized and readable code
- *  Meaningful identifier names
- *  Proper use of whitespace
- *  Consistent style
- *  No debugging or dead code remains
+## Style (5 Points)
 
-Documentation (5)
- *  Class and method-level documentation for all non-trivial methods
- *  Complex blocks of code are commented
- *  No unnecessary or development-style comments remain
- *  Code is otherwise self-documenting
+- Clean, well-organized, and readable code
+- Meaningful identifier names
+- Proper use of whitespace
+- Consistent coding style
+- No debugging or dead code remains
 
-Design (25)
+## Documentation (5 Points)
 
- *  Classes are implemented and utilized properly
- *  Classes are well-designed
-    *  State and interface make sense
-    *  Encapsulation is respected
-    *  Each member field has an appropriate type
-    *  Each class properly models the entity it represents
-    *  Constructors are appropriately defined and used
-    *  Accessor (and maybe mutator) methods are properly implemented
- * Good SOLID principles
-    * -5 to -10 if your `DataConverter` class violates the single-responsibility principle and is a "god class"
-    * -5 for bad modeling (not defining a class when appropriate)
-    * -5 for bad modeling (not using a class when appropriate)
-    * -5 to -15 for breaking encapsulation depending on the severity
- * Points will not be deducted for the following, but:
-    * Inheritance is not necessary for this phase, but it will be for the next; don't design yourself into a corner
-    * You should prefer dynamic data structures, `List`s or `Map`s instead of arrays
-    * You should prefer immutable objects *in general*; avoid setters
+- Class- and method-level documentation for all non-trivial methods
+- Complex blocks of code are commented
+- No unnecessary or development-style comments remain
+- Code is otherwise self-documenting
 
-Correctness (50)
+## Design (25 Points)
 
- *  Submitted JAR must contain code and artifacts and properly run on the grader
- *  All test cases properly execute and display correct output
- *  Output is valid and well-formatted
+- Classes are implemented and utilized properly
+- Classes are well-designed:
+  - State and interface make sense
+  - Encapsulation is respected
+  - Each member field has an appropriate type
+  - Each class properly models the entity it represents
+  - Constructors are appropriately defined and used
+  - Accessor (and, where appropriate, mutator) methods are properly implemented
+- Good adherence to SOLID principles:
+  - **-5 to -10 points** if the `DataConverter` class violates the Single Responsibility Principle and becomes a "god class"
+  - **-5 points** for bad modeling (not defining a class when appropriate)
+  - **-5 points** for bad modeling (not using a class when appropriate)
+  - **-5 to -15 points** for breaking encapsulation, depending on severity
+- Points will not be deducted for the following, but keep these recommendations in mind:
+  - Inheritance is not necessary for this phase, but it will be for the next; avoid designing yourself into a corner
+  - Prefer dynamic data structures, such as `List`s or `Map`s, instead of arrays
+  - Prefer immutable objects in general; avoid setters
 
-Test Case(s) (15)
+## Correctness (50 Points)
 
- *  A valid, non-trivial test case has been submitted with the correct file names, is well-formatted, and correctly executes
+- The submitted JAR must contain the required code and artifacts and run properly on the grader
+- All test cases must execute correctly and display the expected output
+- Output must be valid and well-formatted
 
-Bonus/Honors Items (10 each)
+## Test Case(s) (15 Points)
 
- *  Both XML and JSON formats are used
- *  Test Case submitted 1 week prior to due date.  To receive this bonus, all test case files (csv and xml or json)
-    must be handed in through the webhandin inside your JAR file as specified.  They must all
-    be well-formatted and **may not be copies of ours**.
+- A valid, non-trivial test case has been submitted with the correct file names, is well-formatted, and executes correctly
+
+## Bonus/Honors Items (10 Points Each)
+
+- Both XML and JSON formats are used
+- Test case submitted one week prior to the due date:
+  - To receive this bonus, all test case files (CSV and XML or JSON) must be submitted through WebHandin inside your JAR file, as specified in the Project Overview.
+  - All files must be well-formatted and **must not be copies of ours**
