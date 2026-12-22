@@ -70,6 +70,11 @@ and has name.   All items fall under three main categories. and e
     - All used items' cost is 80% of the retail price.
     - Gift card prices are determined by how much a customer specifies
       for a particular sale.
+    - When sold, a customer may purchase a certain *quantity* of new or
+      used items.  Quantities are always whole numbers.
+    - However, each gift card would be a separate item since the amount
+      could vary (a customer may purchase both a $20 gift card and a
+      $50 gift card).
 
 - **Services**  BG Inc. offers several services that are performed by
   trained staff and may include repair, cleaning, in-home system setup,
@@ -105,13 +110,15 @@ Each sale includes:
 Each store is unique identified with a UUID and has a manager (an employee) and
 an address.
 
-## Customers & Discounts
+## Customers & Rebates
 
 A customer is always a single person.  However, depending on the type of
-customer, a discount may apply (before taxes).
+customer, a per-sale rebate may apply which is applied on the entire sale
+*after* taxes.
 
-- Employees have a 20% discount on every item
-- Gold customers have a membership that gives them a 10% discount on every item
+- Gold customers have a membership that gives them a 10% rebate on each
+  sale.
+- Employees are given a 5% rebate on each sale
 - All other customers pay full price.
 
 ## Taxes
